@@ -23,8 +23,10 @@ A simple and responsive web app built with **HTML, CSS, and JavaScript** to form
 ---
 
 ## 🌐 Demo and Preview
-🔗 **Live Demo**: [Click Here](#)  
-📷 **Preview Screenshot**:  
+🔗 **Live Demo**: [Click Here](https://telephone-formatter-javascript.netlify.app/)  
+
+📷 **Preview Screenshot**:
+  
 ![Preview](/assests/project-demo.png)
 
 ---
